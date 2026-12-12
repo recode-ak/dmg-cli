@@ -2,7 +2,7 @@
 
 **Нерабочая заготовка — не собирается, не используется.**
 
-Код `src/` перенесён как есть из `open-school` (`runners/u7-cli`, трек `legacy-removal_20261112`, Ф6). Он опирается на удалённый legacy-слой open-school (`ApiApp` из `@u7-scl/core/api`, `getModules()`, `TEST_SCHOOL`) и без переписывания не компилируется. `package.json`, `tsconfig.json`, `bunfig.toml` и `about.md` не перенесены намеренно.
+Код `src/` перенесён как есть из `u7-school` (`runners/u7-cli`, трек `legacy-removal_20261112`, Ф6). Он опирается на удалённый legacy-слой u7-school (`ApiApp` из `@u7-scl/core/api`, `getModules()`, `TEST_SCHOOL`) и без переписывания не компилируется. `package.json`, `tsconfig.json`, `bunfig.toml` и `about.md` не перенесены намеренно.
 
 ## Концепция
 
@@ -15,7 +15,7 @@
 - **Одна механика для разных каналов.** Терминал (CLI) и бот используют одно ядро, адаптация — под канал: в терминале строки и автодополнение, в боте — кнопки.
 - **Каталог данных — из окружения** (`DB_DIR`), безопасная работа с живыми данными описана в документе инструмента.
 
-Цель — заменить самописные ручные входы проекта (`scripts/call-uc.ts` в open-school) одним инструментом: интерактивная консоль и разовый `call`.
+Цель — заменить самописные ручные входы проекта (`scripts/call-uc.ts` в u7-school) одним инструментом: интерактивная консоль и разовый `call`.
 
 ## Отличие от `dmg-core gen`
 
@@ -23,5 +23,5 @@
 
 ## Ссылки
 
-- open-school, `conductor/architecture/debt.md` — DEBT-42 (ручные входы `u7-cli` и `call-uc`, критерий снятия).
-- open-school, `conductor/tracks/legacy-removal_20261112/` — трек, в котором код вынесен.
+- u7-school, `conductor/architecture/debt.md` — DEBT-42 (ручные входы `u7-cli` и `call-uc`, критерий снятия).
+- u7-school, `conductor/tracks/legacy-removal_20261112/` — трек, в котором код вынесен.

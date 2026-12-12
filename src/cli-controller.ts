@@ -3,14 +3,14 @@ import { dirname, join } from 'node:path';
 import { stdin as input, stdout as output } from 'node:process';
 import * as readline from 'node:readline/promises';
 import { fileURLToPath } from 'node:url';
-import type { U7BotAppMeta } from '@o-scl/app';
-import type { ApiApp, UcDocType } from '@o-scl/core/api';
+import type { U7BotAppMeta } from '@u7-scl/app';
+import type { ApiApp, UcDocType } from '@u7-scl/core/api';
 import {
   GetUserUcDef,
   ListUsersUcDef,
   UserModuleDef,
   type UserView,
-} from '@o-scl/domain/user/contract';
+} from '@u7-scl/domain/user/contract';
 import { type Command, GuestCaller } from 'dmg-core';
 import { Trace } from 'dmg-core/app';
 
