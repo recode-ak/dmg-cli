@@ -1,6 +1,6 @@
-import { U7App } from '@u7-scl/app';
-import { TEST_SCHOOL } from '@u7-scl/app-legacy/domain';
-import { ConsoleLogger, LogLevel } from '@u7-scl/core/shared';
+import { U7App } from '@o-scl/app';
+import { TEST_SCHOOL } from '@o-scl/app-legacy/domain';
+import { ConsoleLogger, LogLevel } from '@o-scl/core/shared';
 import { CliController } from './cli-controller';
 
 async function main() {
